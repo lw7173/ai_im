@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>灵犀智能 - 登录</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface-dim": "#d9dadb",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#4d44e3",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-container-high": "#e7e8e9",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "on-tertiary-container": "#ffd2be",
+                        "tertiary-container": "#a44100",
+                        "secondary": "#00687a",
+                        "surface-variant": "#e1e3e4",
+                        "primary-fixed": "#e2dfff",
+                        "outline": "#777587",
+                        "outline-variant": "#c7c4d8",
+                        "on-secondary-container": "#006172",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "secondary-fixed": "#acedff",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f8f9fa",
+                        "tertiary": "#7e3000",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#464555",
+                        "on-tertiary-fixed": "#351000",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "on-surface": "#191c1d",
+                        "primary-container": "#4f46e5",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container": "#edeeef",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-primary-container": "#dad7ff",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-background": "#191c1d",
+                        "secondary-container": "#57dffe",
+                        "primary": "#3525cd",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#0f0069",
+                        "on-secondary-fixed": "#001f26",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "surface-container-low": "#f3f4f5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #3525cd 0%, #4f46e5 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface min-h-screen flex items-center justify-center p-4 md:p-8">
+<main class="w-full max-w-5xl grid grid-cols-1 md:grid-cols-12 overflow-hidden rounded-xl shadow-[0_4px_6px_-1px_rgba(53,37,205,0.04),0_10px_15px_-3px_rgba(53,37,205,0.08)]">
+<!-- Left Section: Architectural Brand Illustration -->
+<section class="hidden md:flex md:col-span-5 signature-gradient relative p-12 flex-col justify-between overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-12">
+<span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-headline font-extrabold text-2xl tracking-tighter text-white">灵犀智能</span>
+</div>
+<h1 class="font-headline text-4xl font-extrabold text-white leading-tight mb-6">智能驱动， <br/>沟通无界</h1>
+<p class="text-on-primary-container text-lg max-w-xs font-medium">一站式智能问答客服系统，打造您的专属数字员工。</p>
+</div>
+<!-- Background Aesthetic Elements -->
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="absolute top-[-10%] right-[-10%] w-64 h-64 rounded-full bg-secondary-fixed-dim blur-3xl"></div>
+<div class="absolute bottom-[-5%] left-[-5%] w-80 h-80 rounded-full bg-white blur-[100px]"></div>
+</div>
+<div class="relative z-10 glass-panel p-6 rounded-xl border border-white/10 shadow-xl">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="smart_toy">smart_toy</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary">系统状态</p>
+<p class="text-xs text-on-surface-variant">核心引擎：运行正常</p>
+</div>
+</div>
+<div class="space-y-2">
+<div class="h-1.5 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full w-3/4 bg-primary rounded-full"></div>
+</div>
+<div class="flex justify-between text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">
+<span>正在同步</span>
+<span>75%</span>
+</div>
+</div>
+</div>
+<!-- Abstract Graphic -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full opacity-10 pointer-events-none">
+<img class="w-full h-full object-cover" data-alt="abstract geometric pattern with flowing lines and 3d architectural shapes in deep indigo and white colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXMOIOVIv5o0Y6XQXJg2vOFo9MnzyQf9h6PgGsdddC9NNHdbwxHZUmU8OV9FvP8LEfKovaTTTLVSO2XBRO7gSKTiVN7---ZCfpHNbIYBdTv8XD8XgyZ2COcTuOoHtuXDwBlltPg5iP4PQhDUPETRHDlRQHP-UMGwgLRh6u0VxwJOrRY5cS-3TpC7DcLgGsJFCgCRIa2hueqlYaTWP3AkvBKMOpB7XVNahnlzT-Vhyjc7ria17SjjQvIJkzjDKY8v-JeAfFoch6sfxq"/>
+</div>
+</section>
+<!-- Right Section: Login Form -->
+<section class="bg-surface-container-lowest md:col-span-7 p-8 md:p-16 flex flex-col justify-center">
+<div class="max-w-md mx-auto w-full">
+<div class="mb-10">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-2">登录灵犀智能</h2>
+<p class="text-on-surface-variant font-medium">欢迎回来。请输入您的详细信息。</p>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface ml-1" for="email">邮箱地址</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-xl group-focus-within:text-secondary transition-colors" data-icon="alternate_email">alternate_email</span>
+</div>
+<input class="block w-full pl-11 pr-4 py-3 bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-secondary/20 focus:bg-white transition-all text-on-surface placeholder:text-outline/60" id="email" name="email" placeholder="name@company.com" type="email"/>
+<div class="absolute bottom-0 left-0 h-0.5 w-0 bg-secondary transition-all duration-300 group-focus-within:w-full"></div>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface ml-1" for="password">密码</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-xl group-focus-within:text-secondary transition-colors" data-icon="lock">lock</span>
+</div>
+<input class="block w-full pl-11 pr-4 py-3 bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-secondary/20 focus:bg-white transition-all text-on-surface placeholder:text-outline/60" id="password" name="password" placeholder="••••••••" type="password"/>
+<div class="absolute bottom-0 left-0 h-0.5 w-0 bg-secondary transition-all duration-300 group-focus-within:w-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between py-2">
+<div class="flex items-center">
+<input class="h-4 w-4 text-primary focus:ring-primary border-outline-variant rounded" id="remember-me" name="remember-me" type="checkbox"/>
+<label class="ml-2 block text-sm font-medium text-on-surface-variant" for="remember-me">记住我</label>
+</div>
+<a class="text-sm font-bold text-primary hover:text-primary-container transition-colors" href="#">忘记密码？</a>
+</div>
+<button class="w-full signature-gradient text-white py-4 rounded-xl font-bold shadow-lg hover:shadow-primary/20 active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="submit">
+<span>登录控制面板</span>
+<span class="material-symbols-outlined text-lg" data-icon="login">login</span>
+</button>
+</form>
+<div class="mt-10 pt-8 border-t border-outline-variant/30 text-center">
+<p class="text-on-surface-variant">
+                        初次使用该平台？ 
+                        <a class="text-secondary font-bold hover:underline underline-offset-4 ml-1" href="#">创建账号</a>
+</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Meta -->
+<footer class="fixed bottom-6 text-center w-full px-4 pointer-events-none">
+<p class="text-[10px] font-bold text-outline-variant uppercase tracking-[0.3em]">© 2024 灵犀智能 核心企业智能。保留所有权利。</p>
+</footer>
+</body></html>
